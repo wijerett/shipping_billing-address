@@ -1,0 +1,10 @@
+function toggleBilling() {
+  const billingItems = document.querySelectorAll('#billing input[type="text"]');
+  for (const item of billingItems) {
+    item.disabled = !item.disabled;
+  }
+}
+
+document
+  .getElementById("billing-checkbox")
+  .addEventListener("change", toggleBilling);
